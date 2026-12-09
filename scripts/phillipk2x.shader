@@ -799,7 +799,7 @@ textures/phillipk2x/floor-pk02_floor10-trans
 
     q3map_bouncescale 1.25
 
-    sufraceparm alphashadow
+    surfaceparm alphashadow
     surfaceparm trans
 
     cull none
