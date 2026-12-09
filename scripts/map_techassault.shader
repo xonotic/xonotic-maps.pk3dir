@@ -1,8 +1,8 @@
 textures/map_techassault/red-alert {
 	qer_editorimage textures/map_techassault/red-alert
-	noimpact
-	nolightmap
-	nonsolid
+	surfaceparm noimpact
+	surfaceparm nolightmap
+	surfaceparm nonsolid
 	cull none
 
 	{
